@@ -1,0 +1,105 @@
+{
+  "shortDescription": "Fun animal facts quiz for curious minds!",
+  "questions": [
+    {
+      "question": "Fastest land animal?",
+      "answers": ["Cheetah", "Horse", "Lion"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Largest mammal?",
+      "answers": ["Elephant", "BlueWhale", "Rhino"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Animal with trunk?",
+      "answers": ["Tiger", "Elephant", "Hippo"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Which lays eggs?",
+      "answers": ["Platypus", "Cat", "Dog"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "King of jungle?",
+      "answers": ["Lion", "Bear", "Tiger"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Tallest animal?",
+      "answers": ["Horse", "Giraffe", "Camel"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Black and white bear?",
+      "answers": ["Koala", "Panda", "Sloth"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Only flying mammal?",
+      "answers": ["Bat", "Owl", "Eagle"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Which is venomous?",
+      "answers": ["Cobra", "Deer", "Sheep"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Dolphins are?",
+      "answers": ["Fish", "Mammals", "Birds"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Which has pouch?",
+      "answers": ["Kangaroo", "Dog", "Snake"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Heaviest bird?",
+      "answers": ["Ostrich", "Eagle", "Penguin"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Which sleeps most?",
+      "answers": ["Koala", "Horse", "Wolf"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Fastest bird?",
+      "answers": ["Eagle", "Falcon", "Owl"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Largest reptile?",
+      "answers": ["Croc", "Lizard", "Turtle"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Which changes color?",
+      "answers": ["Frog", "Chameleon", "Cat"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Biggest cat?",
+      "answers": ["Lion", "Tiger", "Jaguar"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "question": "Bird that can’t fly?",
+      "answers": ["Ostrich", "Crow", "Parrot"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Which has 8 legs?",
+      "answers": ["Spider", "Fish", "Frog"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "question": "Whale’s diet?",
+      "answers": ["Krill", "Grass", "Fruit"],
+      "correctAnswerIndex": 0
+    }
+  ]
+}
